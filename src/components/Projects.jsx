@@ -11,32 +11,8 @@ export const projects = [
     title: "TU Documents",
     url: "https://tudocuments.com/",
     image: "projects/tudocuments.png",
-    description: "Platform for TU students to access notes and documents.",
-
-  },
-  {
-    title: "Mobile Care Nepal",
-    url: "https://mobile-care-nepal.vercel.app",
-    image: "projects/mobilecarenepal.png",
-    description: "Mobile repair service booking website.",
-  },
-  {
-    title: "YouTube Clone",
-    url: "https://youtube-clone-rouge-seven.vercel.app",
-    image: "projects/youtubecloneproject.png",
-    description: "Clone of YouTube's UI and core features.",
-  },
-  {
-    title: "Google Clone",
-    url: "https://google-clone-one-tawny.vercel.app",
-    image: "projects/google-clone.png",
-    description: "Clone of Google's search homepage.",
-  },
-  {
-    title: "Word Scramble",
-    url: "https://github.com/Roshan-Khatiwada/word-scramble",
-    image: "projects/wordscramble.png",
-    description: "Word unscrambling word game.",
+    description: "Created a youtube clone.",
+    
   },
     {
     title: "Quiz App",
