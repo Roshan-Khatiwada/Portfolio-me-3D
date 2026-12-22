@@ -139,12 +139,14 @@ const AboutSection = (props) => {
         delay: 1.5,
       }}
     >
-      <TypingText text="  I am a Full Stack Developer from Nepal, passionate 
-      about turning ideas into dynamic websites and applications. With expertise 
-      in both front-end and back-end technologies, I craft seamless user experiences 
-      and efficient systems. I thrive on continuous learning and embrace new challenges
-       in the ever-evolving tech landscape. Let's connect and collaborate to create something 
-       extraordinary together!
+      <TypingText text="  I am an AI/Backend Engineer who builds LLM-agent pipelines
+      and multi-tenant SaaS backends. I design async Python APIs and relational schemas,
+      then wire deterministic tool-calling around LLMs so agents assist without inventing
+      critical data. Alongside backend work, I build React/Three.js web experiences and
+      native Android apps, comfortable owning a service end-to-end from schema design
+      to API to containerized deploy and CI/CD. I'm a vibecoder at heart, moving fast
+      with AI-assisted workflows to prototype and ship without losing sight of clean
+      architecture. Let's connect and collaborate to create something extraordinary together!
        "/>
     </motion.p>
 
@@ -223,12 +225,14 @@ const SkillsSection = () => {
           delay: 1.5,
         }}
   >
-  <TypingText text="    As a Full Stack Developer, I'm skilled in both front-end and back-end development, 
-  with expertise in JavaScript, React, Node.js, and Android app development using Java and Kotlin. I build 
-  dynamic, responsive web and mobile applications, while efficiently managing databases like Firebase and SQL.
-   With a strong foundation in HTML, CSS, and modern frameworks like Next.js and Tailwind CSS, I create visually 
-   appealing, user-friendly interfaces that deliver seamless experiences. 
-I focus on delivering seamless, high-performance user experiences."> 
+  <TypingText text="    I build async, multi-tenant APIs on FastAPI and PostgreSQL, with
+  org-scoped auth, service-layer business logic separated from HTTP routing, and migration
+  safety guards that catch schema drift before it breaks production. On the AI side, I build
+  LLM-agent pipelines that extract, enrich, and validate structured data from documents,
+  using tool-calling and vision-language models while keeping every numeric or regulated
+  value owned by deterministic code. For full-stack delivery, I build interactive React and
+  Three.js frontends alongside native Android apps in Java and Kotlin, and ship it all with
+  Docker containers, CI/CD, and load-balanced deploys rather than a single point of failure.">
 
     </TypingText> 
   </motion.p>

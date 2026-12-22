@@ -6,12 +6,12 @@ import "./DynamicIconCloud.css";
 
 // Define the array of icon slugs
 const slugs = [
-  "android","bootstrap", "c", "cplusplus", "csharp", 
-  "css3", "discord", "dotnet", "figma", "firebase", "git", 
-  "github","gmail", "html5", "instagram", "java", 
-  "javascript", "kotlin", "linkedin", "linux", "mongodb", "nextdotjs", 
-  "npm", "php","react", "stackoverflow", "svg", "tailwindcss", "twitter",
-  "visualstudiocode", "visualstudio", "windows"
+  "android","bootstrap", "c", "cplusplus", "python", "fastapi", "postgresql",
+  "docker", "css3", "discord", "figma", "firebase", "git",
+  "github","gmail", "html5", "instagram", "java",
+  "javascript", "kotlin", "linkedin", "linux", "mongodb", "nextdotjs",
+  "npm", "php","react", "threedotjs", "vitejsdotdev", "stackoverflow", "svg", "tailwindcss", "twitter",
+  "visualstudiocode", "windows"
 ];
 
 // Map icon slugs to vibrant, distinctive colors
@@ -20,10 +20,12 @@ const colorMap = {
   bootstrap: '#8E44AD',      // Purple Bootstrap
   c: '#FF6B6B',             // Coral Red for C
   cplusplus: '#3498DB',      // Bright Blue for C++
-  csharp: '#2ECC71',         // Emerald Green for C#
+  python: '#3776AB',         // Python Blue
+  fastapi: '#009688',        // FastAPI Teal
+  postgresql: '#336791',     // PostgreSQL Blue
+  docker: '#2496ED',         // Docker Blue
   css3: '#3498DB',           // Blue for CSS3
   discord: '#7289DA',        // Discord Blurple
-  dotnet: '#E74C3C',         // Red for .NET
   figma: '#F39C12',          // Orange for Figma
   firebase: '#FFA726',       // Amber for Firebase
   git: '#E67E22',           // Orange for Git
@@ -41,12 +43,13 @@ const colorMap = {
   npm: '#E74C3C',           // Red for npm
   php: '#9B59B6',           // Purple for PHP
   react: '#61DAFB',          // React Blue
+  threedotjs: '#FFFFFF',     // Three.js White
+  vitejsdotdev: '#646CFF',   // Vite Purple
   stackoverflow: '#F39C12',  // Orange for Stack Overflow
   svg: '#E74C3C',           // Red for SVG
   tailwindcss: '#06B6D4',    // Cyan for Tailwind
   twitter: '#1DA1F2',        // Twitter Blue
   visualstudiocode: '#007ACC', // VS Code Blue
-  visualstudio: '#5C2D91',   // Purple for Visual Studio
   windows: '#0078D4',        // Windows Blue
 };
 
@@ -83,10 +86,12 @@ const formatIconName = (slug) => {
     bootstrap: "Bootstrap",
     c: "C Programming",
     cplusplus: "C++",
-    csharp: "C#",
+    python: "Python",
+    fastapi: "FastAPI",
+    postgresql: "PostgreSQL",
+    docker: "Docker",
     css3: "CSS3",
     discord: "Discord",
-    dotnet: ".NET",
     figma: "Figma",
     firebase: "Firebase",
     git: "Git",
@@ -104,12 +109,13 @@ const formatIconName = (slug) => {
     npm: "NPM",
     php: "PHP",
     react: "React",
+    threedotjs: "Three.js",
+    vitejsdotdev: "Vite",
     stackoverflow: "Stack Overflow",
     svg: "SVG",
     tailwindcss: "Tailwind CSS",
     twitter: "Twitter",
     visualstudiocode: "VS Code",
-    visualstudio: "Visual Studio",
     windows: "Windows",
   };
   
