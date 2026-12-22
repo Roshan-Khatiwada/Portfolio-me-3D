@@ -139,14 +139,12 @@ const AboutSection = (props) => {
         delay: 1.5,
       }}
     >
-      <TypingText text="  I am an AI/Backend Engineer who builds LLM-agent pipelines
-      and multi-tenant SaaS backends. I design async Python APIs and relational schemas,
-      then wire deterministic tool-calling around LLMs so agents assist without inventing
-      critical data. Alongside backend work, I build React/Three.js web experiences and
-      native Android apps, comfortable owning a service end-to-end from schema design
-      to API to containerized deploy and CI/CD. I'm a vibecoder at heart, moving fast
-      with AI-assisted workflows to prototype and ship without losing sight of clean
-      architecture. Let's connect and collaborate to create something extraordinary together!
+      <TypingText text="  I am an AI/Backend Engineer from Nepal, passionate
+      about building LLM-agent pipelines and multi-tenant SaaS backends. With expertise
+      in async Python APIs and React/Three.js frontends, I craft seamless user experiences
+      and efficient systems. I thrive on continuous learning and embrace new challenges
+       in the ever-evolving tech landscape. Let's connect and collaborate to create something
+       extraordinary together!
        "/>
     </motion.p>
 
@@ -225,14 +223,13 @@ const SkillsSection = () => {
           delay: 1.5,
         }}
   >
-  <TypingText text="    I build async, multi-tenant APIs on FastAPI and PostgreSQL, with
-  org-scoped auth, service-layer business logic separated from HTTP routing, and migration
-  safety guards that catch schema drift before it breaks production. On the AI side, I build
-  LLM-agent pipelines that extract, enrich, and validate structured data from documents,
-  using tool-calling and vision-language models while keeping every numeric or regulated
-  value owned by deterministic code. For full-stack delivery, I build interactive React and
-  Three.js frontends alongside native Android apps in Java and Kotlin, and ship it all with
-  Docker containers, CI/CD, and load-balanced deploys rather than a single point of failure.">
+  <TypingText text="    As an AI/Backend Engineer, I'm skilled in both LLM-agent pipelines and
+  async backend development, with expertise in Python, FastAPI, PostgreSQL, and Android app
+  development using Java and Kotlin. I build dynamic, high-performance APIs and mobile
+  applications, while efficiently managing data with deterministic tool-calling around LLMs.
+  With a strong foundation in React, Three.js, and modern tools like Docker and CI/CD,
+  I create visually appealing, user-friendly interfaces that deliver seamless experiences.
+I focus on delivering seamless, high-performance user experiences.">
 
     </TypingText> 
   </motion.p>

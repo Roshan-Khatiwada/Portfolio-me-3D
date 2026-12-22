@@ -4,33 +4,24 @@ import { FaArrowLeft } from "react-icons/fa";
 import { motion } from 'framer-motion';
 import UTurnArrow from "/src/components/icons/UTurnArrow";
 import { FaUser, FaInfoCircle, FaBriefcase, FaTools, FaProjectDiagram, FaEnvelope, FaExclamationTriangle, FaHandPeace, FaQuestionCircle } from 'react-icons/fa';
-import { FaReact, FaCube, FaNodeJs, FaCode, FaGithub, FaCss3,FaJava,FaHtml5} from 'react-icons/fa';
-import AnimatedPercent from './AnimatedPercent';
+import { FaReact, FaCube, FaNodeJs, FaCode, FaGithub, FaCss3, FaJava, FaHtml5, FaDocker, FaGitAlt, FaAndroid, FaPython } from 'react-icons/fa';
+import { SiFastapi, SiPostgresql, SiThreedotjs, SiTailwindcss, SiKotlin } from 'react-icons/si';
 const skills = [
-  {
-    level: 80,
-    icon: <FaReact size={40} className="text-blue-500" />,
-  },
-  {
-    level: 60,
-    icon: <FaJava size={40} className="text-green-500" />,
-  },
-  {
-    level: 75,
-    icon: <FaNodeJs size={40} className="text-green-600" />,
-  },
-  {
-    level: 50,
-    icon: <FaHtml5 size={40} className="text-blue-600" />,
-  },
-  {
-    level: 85,
-    icon: <FaGithub size={40} className="text-gray-800" color='#b3be62' />,
-  },
-  {
-    level: 90,
-    icon: <FaCss3 size={40} className="text-blue-500" />,
-  },
+  { name: 'Python', icon: <FaPython size={40} className="text-yellow-400" /> },
+  { name: 'FastAPI', icon: <SiFastapi size={40} className="text-teal-400" /> },
+  { name: 'PostgreSQL', icon: <SiPostgresql size={40} className="text-blue-400" /> },
+  { name: 'React', icon: <FaReact size={40} className="text-blue-500" /> },
+  { name: 'Three.js', icon: <SiThreedotjs size={40} className="text-white" /> },
+  { name: 'Tailwind CSS', icon: <SiTailwindcss size={40} className="text-cyan-400" /> },
+  { name: 'Node.js', icon: <FaNodeJs size={40} className="text-green-600" /> },
+  { name: 'Java', icon: <FaJava size={40} className="text-green-500" /> },
+  { name: 'Kotlin', icon: <SiKotlin size={40} className="text-purple-400" /> },
+  { name: 'Android', icon: <FaAndroid size={40} className="text-green-400" /> },
+  { name: 'Docker', icon: <FaDocker size={40} className="text-blue-400" /> },
+  { name: 'Git', icon: <FaGitAlt size={40} className="text-orange-500" /> },
+  { name: 'GitHub', icon: <FaGithub size={40} color='#b3be62' /> },
+  { name: 'HTML5', icon: <FaHtml5 size={40} className="text-orange-600" /> },
+  { name: 'CSS3', icon: <FaCss3 size={40} className="text-blue-500" /> },
 ];
 
 
@@ -63,36 +54,18 @@ const Skills = ({ command }) => {
       </div>
      
        <div id='lower'>
-            {/* Skill Levels Section */}
-        <div id='skills_lower_div'>
+            {/* Skill Icons Grid */}
+        <div id='skills_lower_div' className="grid grid-cols-5 gap-6 pt-5">
           {skills.map((skill, index) => (
             <motion.div
-              className="skill-container flex justify-between items-center"
+              className="flex flex-col items-center justify-center gap-2"
               key={index}
-              initial={{ opacity: 0, y: 0 }}
+              initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0, delay: index * 0 }}
+              transition={{ duration: 0.3, delay: index * 0.05 }}
             >
-              <div className="flex items-center space-x-2 pt-5">
-                {skill.icon}
-
-              </div>
-
-              {/* Skill Level Bar */}
-              <div className="skill-level w-full  rounded-full mt-2 ml-4"
-              style={{ backgroundColor:'#c0c0c0'}}
-              >
-                <motion.div
-                  className="h-3 bg-green rounded-full"
-                  style={{ width: `${skill.level}%`, backgroundColor:'#6773ff'}}
-                  initial={{ scaleX: 0, originX: 0 }}
-                  animate={{ scaleX: 1 }}
-                  transition={{ duration: 1, delay: index * 0.1}}
-                />
-              </div>
-              <div className="percentage text-white font-bold ml-4">
-                <AnimatedPercent level={skill.level} /> {/* Pass skill.level here */}
-              </div>
+              {skill.icon}
+              <span className="text-white text-xs font-bold">{skill.name}</span>
             </motion.div>
           ))}
         </div>

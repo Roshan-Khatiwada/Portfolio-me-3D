@@ -44,12 +44,12 @@ const About = ({ command }) => {
                          <FaCheckCircle style={{ marginLeft: '5px' }} color='green' id='logo1'/>
                         </div>
                           <div id='about_post'>
-                          Web & Android developer
+                          AI/Backend Engineer
                         </div>
                  </div>
            </div>
            <div id='about_second_div'>
-            Hii there! I'm Roshan Khatiwada, a passionate full-stack developer eager to build innovative web and android applications.
+            Hii there! I'm Roshan Khatiwada, an AI/Backend Engineer eager to build LLM-agent pipelines and multi-tenant SaaS backends.
            </div>
            <div id='about_third_div'>
                 <a href="https://github.com/Roshan-Khatiwada" target="_blank" rel="noopener noreferrer">
