@@ -7,17 +7,25 @@ const TypingText = ({ text = "", speed = 20 }) => {
   useEffect(() => {
     if (!text || typeof text !== 'string') return;  // Ensure text is valid
 
-    let index = 0;
-    const interval = setInterval(() => {
-      setDisplayedText((prev) => prev + (text[index] || "")); // Append only valid characters
-      index += 1;
+    let cancelled = false;
+    let timeoutId;
 
-      if (index === text.length) {
-        clearInterval(interval);  // Stop the interval when all characters are typed
-      }
-    }, speed);
+    setDisplayedText('');
 
-    return () => clearInterval(interval);  // Cleanup interval on unmount
+    const typeChar = (index) => {
+      if (cancelled || index >= text.length) return;
+      // Slice instead of appending a single char, so a stray duplicate tick
+      // can never leave repeated/garbled letters in the output.
+      setDisplayedText(text.slice(0, index + 1));
+      timeoutId = setTimeout(() => typeChar(index + 1), speed);
+    };
+
+    typeChar(0);
+
+    return () => {
+      cancelled = true;
+      clearTimeout(timeoutId);
+    };
   }, [text, speed]);
 
   return (
