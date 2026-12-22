@@ -84,10 +84,16 @@ bottom: 2px;
 }
 
 #center_div {
-  height: 35vw; 
-  width: 60vw;   
+  height: 35vw;
+  width: 60vw;
   background-color: rgba(0, 0, 0, 0.576);
   margin: auto;
+  transition: height 0.2s ease, width 0.2s ease;
+}
+
+#center_div.maximized {
+  height: 95vh;
+  width: 95vw;
 }
 
 #terminal_head{
